@@ -1,7 +1,7 @@
 ```html
 <div align="center">
 
-<img src="sonalika-banner.gif" width="100%" alt="Sonalika Pal AI Dream Scientist">
+<img src="sonalika-banner.png" width="100%" alt="Sonalika Pal AI Dream Scientist">
 
 # SONALIKA PAL
 
