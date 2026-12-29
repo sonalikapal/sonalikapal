@@ -1,24 +1,15 @@
+```html
 <div align="center">
 
-<img src="sonalika-banner.gif"
-     width="100%"
-     alt="Sonalika Pal AI Dream Scientist">
+<img src="sonalika-banner.gif" width="100%" alt="Sonalika Pal AI Dream Scientist">
 
 # SONALIKA PAL
 
-### AI/ML ENGINEER
+### 🚀 Aspiring AI/ML Engineer | Developer
 
 *Dream • Code • Innovate*
 
-</div>
-
-<div align="center">
-
-# 👩‍💻 Hi, I'm Sonalika Pal
-
-### 🚀 Aspiring AI/ML Engineer | Developer | Tech Enthusiast
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=MCA+AI%2FML+Student;Learning+Python+%26+Web+Development;Building+Creative+Projects;Future+AI%2FML+Engineer" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=MCA+AI%2FML+Student;Learning+Python;Building+Creative+Projects;Future+AI%2FML+Engineer" />
 
 </div>
 
@@ -93,3 +84,4 @@ Exploring AI-powered media verification and originality tracking.
 ### ✨ Code • Create • Learn • Innovate ✨
 
 </div>
+```
