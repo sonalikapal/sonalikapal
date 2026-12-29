@@ -1,5 +1,19 @@
 <div align="center">
 
+<img src="sonalika-banner.gif"
+     width="100%"
+     alt="Sonalika Pal AI Dream Scientist">
+
+# SONALIKA PAL
+
+### AI/ML ENGINEER
+
+*Dream • Code • Innovate*
+
+</div>
+
+<div align="center">
+
 # 👩‍💻 Hi, I'm Sonalika Pal
 
 ### 🚀 Aspiring AI/ML Engineer | Developer | Tech Enthusiast
